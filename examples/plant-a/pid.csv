@@ -1,0 +1,9 @@
+tag,kind,src,dst
+P-101,pump,,
+V-101,valve,,
+TT-101,sensor,,
+FIC-101,controller,,
+,,P-101,V-101
+,,V-101,TT-101
+,,TT-101,FIC-101
+,,FIC-101,V-101

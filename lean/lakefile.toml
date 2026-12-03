@@ -1,0 +1,9 @@
+name = "hazop"
+version = "0.1.0"
+defaultTargets = ["PlantData"]
+
+[[lean_lib]]
+name = "HazopInvariants"
+
+[[lean_lib]]
+name = "PlantData"
