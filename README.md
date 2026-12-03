@@ -74,6 +74,10 @@ example coverage, and Lean code generation.
 - Structural certificate only: no risk ranking, no SIL/LOA, no HAZOP team replacement.
 - `decide` over large plants needs `set_option maxRecDepth` (emitted by the generator).
 
+## Кратко по-русски
+
+Генерирует черновик HAZOP по схеме: LLM предлагает отклонения по узлам, затем проверяется покрытие и собирается Lean-сертификат.
+
 ## License
 
 MIT © 2026 Anne (Anne117)
